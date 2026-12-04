@@ -31,16 +31,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shirtslab-mapo.xyz/posts/gemini-coverage-20260704-003.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shirtslab-mapo.xyz/posts/gemini-coverage-20260704-004.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shirtslab-mapo.xyz/posts/gemini-coverage-20260705-142.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -57,11 +47,6 @@
   </url>
   <url>
     <loc>https://shirtslab-mapo.xyz/posts/qa-001-ofnen.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shirtslab-mapo.xyz/posts/t3link-002-5zu7m8.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
